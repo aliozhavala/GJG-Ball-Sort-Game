@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="gif1 vid" src="https://github.com/user-attachments/assets/406f7e60-e950-4156-b043-4ec33df4783e" />
+<img width="500" alt="gif1 vid" src="https://github.com/user-attachments/assets/406f7e60-e950-4156-b043-4ec33df4783e" />
 
 # Ball Sort
 
